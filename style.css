@@ -1,0 +1,64 @@
+body{
+    
+    font-family: pavan;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+/* Navbar */
+.navbar {
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+    content: left space;
+    align-items: center;
+    padding: 3% 10px;
+    background-color: #0a0d63;
+    color: white;
+}
+.nav-links a {
+    color: white;
+    text-decoration: underline;
+    align-items: center;
+    margin: 10px;
+    font-weight: bold;
+}
+/* Card */
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    width: 200px;
+    text-align: center;
+}
+.card p {
+    font-size: 18px;
+    color: #333;
+    font-weight: bold;
+}
+    /* Table */
+.table-container {
+    padding: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #beb2b2;
+    text-align: center;
+}
+th {
+    background-color: #1587b0;
+    color: white;
+}
